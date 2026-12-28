@@ -142,6 +142,7 @@ func TestRepositoryTreeHasNoSymlinksAndIdenticalPluginManifests(t *testing.T) {
 
 func splitFrontmatter(t *testing.T, doc string) (map[string]any, string) {
 	t.Helper()
+	doc = strings.ReplaceAll(doc, "\r\n", "\n")
 	require.True(t, strings.HasPrefix(doc, "---\n"), "missing opening YAML frontmatter delimiter")
 	rest := strings.TrimPrefix(doc, "---\n")
 	rawFM, body, ok := strings.Cut(rest, "\n---\n")
