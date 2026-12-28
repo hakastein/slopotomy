@@ -7,9 +7,6 @@ on:
 permissions:
   contents: read
 
-env:
-  LGTM_VERSION: v0.21.0
-
 jobs:
   go:
     runs-on: ubuntu-latest
@@ -18,7 +15,6 @@ jobs:
       - uses: actions/setup-go@v5
         with:
           go-version-file: go.mod
-      - run: go install github.com/hakastein/lgtm/cmd/lgtm@${{ env.LGTM_VERSION }}
       - run: make go TESTFLAGS=-v
 
   windows:
@@ -30,6 +26,5 @@ jobs:
       - uses: actions/setup-go@v5
         with:
           go-version-file: go.mod
-      - run: go install github.com/hakastein/lgtm/cmd/lgtm@${{ env.LGTM_VERSION }}
       - run: go vet ./...
       - run: go test -v ./...
