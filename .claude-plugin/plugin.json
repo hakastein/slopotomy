@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "slopotomy",
+  "description": "Agent skills against AI slop in technical prose and code comments (EN/RU).",
+  "author": {
+    "name": "hakastein"
+  }
+}

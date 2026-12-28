@@ -1,0 +1,43 @@
+{
+  "version": 3,
+  "driver": "claude",
+  "drivers": {
+    "claude": {
+      "type": "claude"
+    }
+  },
+  "skillPaths": [
+    "~/.bb/skills"
+  ],
+  "stages": {
+    "quality": {
+      "skills": {
+        "onDemand": [
+          "owner-engineering-defaults",
+          "codebase-design"
+        ],
+        "always": [
+          "designing-go-api"
+        ]
+      }
+    },
+    "tests": {
+      "paths": [
+        "**/*_test.go"
+      ],
+      "skills": {
+        "always": [
+          "useful-tests",
+          "writing-go-tests"
+        ]
+      }
+    },
+    "comments": {
+      "skills": {
+        "always": [
+          "writing-code-comments"
+        ]
+      }
+    }
+  }
+}
