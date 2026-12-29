@@ -1,0 +1,6 @@
+github.com/hakastein/smith v0.10.0 h1:8KRvslk9ah1UhrUKKdzNMIJsOVge/LNFPUs8NNLHNUc=
+github.com/hakastein/smith v0.10.0/go.mod h1:5goiA0Le0CO248sAXd4oeelPewvasrMPKeVJ8lHvaQA=
+github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
+github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
+go.yaml.in/yaml/v3 v3.0.6 h1:zcDfvjXEqTQmpjniUBLc91xYJMB2c4QOFxEF/LCEckM=
+go.yaml.in/yaml/v3 v3.0.6/go.mod h1:HVTZu1O7/Vkt2N+BFy8Zza+lnLsABggaTM2ZpNIGuKg=
